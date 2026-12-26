@@ -1,4 +1,5 @@
 # MathViewSvelte
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/MathViewSvelte)
 
 MathViewSvelte is a small Svelte component experiment that turns a text arithmetic expression into a visual, two-dimensional layout. Instead of evaluating the expression, it displays its structure: additions and other non-division operations are arranged in rows, while division is drawn as a stacked fraction.
 
